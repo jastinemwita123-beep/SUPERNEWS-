@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUPERNEWS! | Habari za Tanzania na Dunia</title>
+  <meta name="description" content="SUPERNEWS! — Habari, uchambuzi na makala kwa Kiswahili na Kiingereza.">
+  <link rel="canonical" href="https://jastinemwita123-beep.github.io/SUPERNEWS/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:site_name" content="SUPERNEWS!">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SUPERNEWS!">
+  <meta property="og:description" content="Habari za Tanzania na Dunia.">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"SUPERNEWS!","url":"https://jastinemwita123-beep.github.io/SUPERNEWS/","logo":"https://jastinemwita123-beep.github.io/SUPERNEWS/images/logo.png"}
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="SUPERNEWS Home">SUPERNEWS<span>!</span></a>
+  <div class="header-actions">
+    <button id="languageToggle" class="lang" type="button" aria-label="Change language">SW | EN</button>
+    <a class="contact-link" href="contact.html" data-sw="Wasiliana" data-en="Contact">Wasiliana</a>
+  </div>
+</header>
+<nav class="category-nav" aria-label="Categories">
+  <a href="#latest" data-sw="Zote" data-en="All">Zote</a>
+  <a href="#latest" data-sw="Tanzania" data-en="Tanzania">Tanzania</a>
+  <a href="#latest" data-sw="Biashara" data-en="Business">Biashara</a>
+  <a href="#latest" data-sw="Utalii" data-en="Tourism">Utalii</a>
+  <a href="#latest" data-sw="Teknolojia" data-en="Technology">Teknolojia</a>
+</nav>
+<main class="container">
+  <section class="intro">
+    <p class="eyebrow" data-sw="HABARI • UCHAMBUZI • DUNIA" data-en="NEWS • ANALYSIS • WORLD">HABARI • UCHAMBUZI • DUNIA</p>
+    <h1 data-sw="Habari zinazokupa uelewa." data-en="News that gives you perspective.">Habari zinazokupa uelewa.</h1>
+    <p data-sw="Habari na makala kwa Kiswahili na Kiingereza." data-en="News and articles in Swahili and English.">Habari na makala kwa Kiswahili na Kiingereza.</p>
+  </section>
+  <section id="latest">
+    <div class="section-heading"><h2 data-sw="Makala za hivi karibuni" data-en="Latest stories">Makala za hivi karibuni</h2></div>
+    <div id="articleList" class="article-list" aria-live="polite"></div>
+    <button id="loadMore" class="load-more" type="button" hidden data-sw="Pakia makala zaidi" data-en="Load more stories">Pakia makala zaidi</button>
+    <p id="emptyState" class="empty" hidden data-sw="Hakuna makala kwa sasa." data-en="No articles yet.">Hakuna makala kwa sasa.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <a href="about.html" data-sw="Kuhusu sisi" data-en="About">Kuhusu sisi</a>
+  <a href="privacy.html" data-sw="Sera ya faragha" data-en="Privacy policy">Sera ya faragha</a>
+  <a href="terms.html" data-sw="Masharti" data-en="Terms">Masharti</a>
+  <a href="contact.html" data-sw="Mawasiliano" data-en="Contact">Mawasiliano</a>
+  <p>© <span id="year"></span> SUPERNEWS!</p>
+</footer>
+<script src="makala.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

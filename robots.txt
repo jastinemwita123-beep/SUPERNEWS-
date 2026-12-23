@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jastinemwita123-beep.github.io/SUPERNEWS/sitemap.xml
